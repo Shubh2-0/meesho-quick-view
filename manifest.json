@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Meesho Product Quick View",
+  "version": "1.3.0",
+  "description": "Adds a \"See Your Product on Meesho\" button and a Copy ID button under each product image in Meesho Supplier Panel.",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "host_permissions": [
+    "https://supplier.meesho.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Meesho Product Quick View"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://supplier.meesho.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
