@@ -13,6 +13,8 @@ Adds a *See Your Product on Meesho* button and a *Copy ID* button under every pr
 ![Privacy](https://img.shields.io/badge/data%20collected-none-2ea44f)
 ![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-published-blue?logo=googlechrome&logoColor=white)
 
+<a href="https://chromewebstore.google.com/detail/mbhgdfcoaknbpcipgkladehfcaffijke"><img src="https://img.shields.io/badge/Add%20to%20Chrome-Install%20from%20Chrome%20Web%20Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install from the Chrome Web Store"></a>
+
 <img src="store/demo-buttons.png" alt="Purple buttons under each product image" width="860">
 
 <sub>Illustration with placeholder products — the buttons are the real extension UI.</sub>
@@ -36,7 +38,11 @@ Adds a *See Your Product on Meesho* button and a *Copy ID* button under every pr
   <img src="store/screenshot-2-welcome.png" alt="Welcome page shown after install" width="48%">
 </p>
 
-## 🚀 How to use
+## 🚀 Install & use
+
+**Install:** [Meesho Product Quick View on the Chrome Web Store](https://chromewebstore.google.com/detail/mbhgdfcoaknbpcipgkladehfcaffijke) — one click.
+
+**Use:**
 
 1. Log in at [supplier.meesho.com](https://supplier.meesho.com) and open **Catalogs / Products**.
 2. Wait for the product images to load — a purple button appears under each one.
